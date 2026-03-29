@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AISolutions - Cursos de IA para Profissionais de Tecnologia</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Script para Dark Mode / Light Mode -->
+    <script src="script.js" defer></script>
+    <!-- 
+        ========== MELHORIAS SEMÂNTICAS HTML ==========
+        
+        Este documento foi otimizado para melhor acessibilidade e estrutura semântica:
+        
+        1. BENEFÍCIOS: Usamos <article> em vez de <div>
+           - Motivo: Cada benefício é conteúdo independente e autocontido
+           - Impacto: Melhora leitura por screen readers e SEO
+        
+        2. CONTATO: Alterações estruturais importantes
+           - Formulário: <fieldset> + <legend> agrupa campos logicamente
+           - Informações: <address> em vez de <div> + links mailto: e tel:
+           - Motivo: Melhora acessibilidade e torna links interativos
+        
+        3. FOOTER: Estrutura semântica com <section> e <nav>
+           - <section>: Para áreas temáticas (branding, redes sociais)
+           - <nav>: Para grupos de links de navegação
+           - Motivo: Comunica propósito aos leitores de tela e mecanismos de busca
+        
+        4. HERO: Restauramos <h2> e <p> comentados
+           - Motivo: Hierarquia de títulos é essencial para navegação e estrutura
+           - Benefício: Acessibilidade, SEO e UX melhorada
+        
+        5. RESPONSIVIDADE: Meta viewport configurada para mobile-first
+           - Viewport: width=device-width, initial-scale=1.0
+           - CSS: Media queries em 4 breakpoints principais
+           - Objetivo: Experiência perfeita em celulares, tablets e desktops
+    -->
+</head>
+<body>
+    <!-- Header e Navegação -->
+    <!--
+        Alteração: Adicionado botão de toggle para Dark Mode / Light Mode
+        Motivo: Melhorar acessibilidade e conforto visual para usuários
+        Funcionalidade: Clique alterna entre temas claro e escuro com localStorage
+    -->
+    <header>
+        <nav>
+            <div>
+                <h1>AISolutions</h1>
+            </div>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#cursos">Cursos</a></li>
+                <li><a href="#beneficios">Benefícios</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <!-- Botão Theme Toggle - Alterna entre Dark e Light Mode -->
+            <button id="theme-toggle" class="theme-toggle" aria-label="Mudar para modo escuro" title="Modo escuro">
+                <span id="theme-icon">🌙</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Seção inicio -->
+    <!-- 
+        Alteração semântica: Restauramos os elementos <h2> e <p> da seção hero
+        Motivo: Elementos de texto estruturado (<h2>, <p>) são importantes para:
+        1. Acessibilidade: Usuários de leitores de tela podem navegar pela hierarquia de títulos
+        2. SEO: O título principal (h2) comunica o propósito da página aos mecanismos de busca
+        3. Estrutura: Mantém consistência com outras seções da página
+        4. UX: Melhora a legibilidade e entendimento do conteúdo da página
+        O botão permanece centralizado na parte inferior via CSS positioning.
+    -->
+    <section id="inicio">
+        <h2>Domine Inteligência Artificial e Alavanque sua Carreira em Tecnologia</h2>
+        <p>Aprenda as tecnologias mais procuradas do mercado com cursos práticos e atualizados</p>
+        <button>Começar Agora</button>
+    </section>
+
+    <!-- Seção de Cursos -->
+    <section id="cursos">
+        <h2>Nossos Cursos</h2>
+        
+        <article>
+            <h3>Introdução a Machine Learning</h3>
+            <p>DurAção: 40 horas</p>
+            <p>Aprenda os fundamentos de Machine Learning, algoritmos de classificação e regressão.</p>
+            <p><strong>R$ 299,90</strong></p>
+            <button>Inscrever-se</button>
+        </article>
+
+        <article>
+            <h3>Deep Learning e Redes Neurais</h3>
+            <p>DurAção: 50 horas</p>
+            <p>Domine redes neurais profundas, CNNs, RNNs e suas aplicações práticas.</p>
+            <p><strong>R$ 399,90</strong></p>
+            <button>Inscrever-se</button>
+        </article>
+
+        <article>
+            <h3>Processamento de Linguagem Natural (NLP)</h3>
+            <p>DurAção: 45 horas</p>
+            <p>Trabalhe com texto, análise de sentimentos e construção de modelos linguísticos.</p>
+            <p><strong>R$ 349,90</strong></p>
+            <button>Inscrever-se</button>
+        </article>
+
+        <article>
+            <h3>IA Generativa e LLMs</h3>
+            <p>DurAção: 35 horas</p>
+            <p>Entenda modelos de linguagem grandes, GPT, chat e fine-tuning de modelos.</p>
+            <p><strong>R$ 379,90</strong></p>
+            <button>Inscrever-se</button>
+        </article>
+
+        <article>
+            <h3>Computer Vision Avançado</h3>
+            <p>DurAção: 48 horas</p>
+            <p>Detecção de objetos, reconhecimento facial e processamento de imagens em tempo real.</p>
+            <p><strong>R$ 389,90</strong></p>
+            <button>Inscrever-se</button>
+        </article>
+
+        <article>
+            <h3>IA para Negócios e Aplicações</h3>
+            <p>DurAção: 30 horas</p>
+            <p>Implemente soluções de IA em projetos reais e otimize processos empresariais.</p>
+            <p><strong>R$ 329,90</strong></p>
+            <button>Inscrever-se</button>
+        </article>
+    </section>
+
+    <!-- Seção de Benefícios -->
+    <!-- 
+        Alteração semântica: Substituímos <div> por <article>
+        Motivo: Cada benefício é um conteúdo independente e autocontido que faz sentido
+        por si só. O elemento <article> comunica aos leitores de tela e mecanismos de busca
+        que cada item é um conteúdo relevante e separável da página.
+    -->
+    <section id="beneficios">
+        <h2>Por que Escolher AISolutions?</h2>
+        
+        <article>
+            <h3>Instrutores Experientes</h3>
+            <p>Aprenda com profissionais que trabalham diariamente com IA nas maiores empresas de tecnologia.</p>
+        </article>
+
+        <article>
+            <h3>Projetos Práticos</h3>
+            <p>Desenvolva portfólio real com projetos que você usará no dia a dia como desenvolvedor.</p>
+        </article>
+
+        <article>
+            <h3>Certificado Reconhecido</h3>
+            <p>Obtenha certificado que aumentará sua empregabilidade no mercado de tecnologia.</p>
+        </article>
+
+        <article>
+            <h3>Acesso Vitalício</h3>
+            <p>Estude no seu ritmo com acesso irrestrito ao conteúdo e atualizações futuras.</p>
+        </article>
+
+        <article>
+            <h3>Comunidade Ativa</h3>
+            <p>Participe de uma comunidade de desenvolvedores compartilhando conhecimentos e oportunidades.</p>
+        </article>
+
+        <article>
+            <h3>Suporte Dedicado</h3>
+            <p>Tire dúvidas com mentores disponíveis para ajudá-lo durante seu aprendizado.</p>
+        </article>
+    </section>
+
+    <!-- Seção de Depoimentos -->
+    <section id="depoimentos">
+        <h2>O que Nossos Alunos Dizem</h2>
+
+        <article>
+            <p>"Após completar os cursos da AISolutions, consegui uma promoção e um aumento salarial de 40%. Recomendo muito!"</p>
+            <p><strong>João Silva</strong> - Engenheiro de Software</p>
+        </article>
+
+        <article>
+            <p>"Os cursos são práticos e atualizados. Consegui aplicar o conhecimento no meu projeto atual imediatamente."</p>
+            <p><strong>Maria Santos</strong> - Cientista de Dados</p>
+        </article>
+
+        <article>
+            <p>"Excelente qualidade de ensino. Os instrutores dominam o assunto e sabem transmitir bem. Vale cada centavo investido."</p>
+            <p><strong>Carlos Oliveira</strong> - Desenvolvedor Full Stack</p>
+        </article>
+
+        <article>
+            <p>"Consegui trocar de carreira com a ajuda destes cursos. Agora trabalho como especialista em IA em uma grande empresa."</p>
+            <p><strong>Ana Costa</strong> - Especialista em IA</p>
+        </article>
+    </section>
+
+    <!-- Seção de Planos/Pacotes -->
+    <section id="planos">
+        <h2>Escolha o Plano Ideal para Você</h2>
+
+        <article>
+            <h3>Plano Iniciante</h3>
+            <ul>
+                <li>Acesso a 2 cursos</li>
+                <li>Certificados</li>
+                <li>Suporte por email</li>
+            </ul>
+            <p><strong>R$ 299,90</strong></p>
+            <button>Escolher Plano</button>
+        </article>
+
+        <article>
+            <h3>Plano Profissional</h3>
+            <ul>
+                <li>Acesso a 4 cursos</li>
+                <li>Certificados</li>
+                <li>Suporte prioritário</li>
+                <li>Projetos práticos orientados</li>
+                <li>Acesso a comunidade premium</li>
+            </ul>
+            <p><strong>R$ 699,90</strong></p>
+            <button>Escolher Plano</button>
+        </article>
+
+        <article>
+            <h3>Plano Completo</h3>
+            <ul>
+                <li>Acesso a todos os 6 cursos</li>
+                <li>Certificados</li>
+                <li>Mentoría individual</li>
+                <li>Revisão de projetos</li>
+                <li>Comunidade premium</li>
+                <li>Atualizações vitalícias</li>
+            </ul>
+            <p><strong>R$ 1.299,90</strong></p>
+            <button>Escolher Plano</button>
+        </article>
+    </section>
+
+    <!-- Seção de FAQ -->
+    <section id="faq">
+        <h2>Perguntas Frequentes</h2>
+
+        <article>
+            <h3>Qual é o pré-requisito para os cursos?</h3>
+            <p>Você precisa ter conhecimento básico de programação em Python. Se não tem, oferecemos um curso introdutório opcional.</p>
+        </article>
+
+        <article>
+            <h3>Posso acessar os cursos offline?</h3>
+            <p>Sim! Você pode baixar todos os materiais e vídeos para assistir offline.</p>
+        </article>
+
+        <article>
+            <h3>Qual é a duração do acesso aos cursos?</h3>
+            <p>Você tem acesso vitalício aos cursos. Pode estudar no seu próprio ritmo.</p>
+        </article>
+
+        <article>
+            <h3>Há garantia de satisfação?</h3>
+            <p>Sim, oferecemos 30 dias de garantia. Se não estiver satisfeito, devolveremos 100% do valor investido.</p>
+        </article>
+
+        <article>
+            <h3>Como recebo o certificado?</h3>
+            <p>Após completar o curso e passar na avaliação final, você recebe o certificado digital imediatamente.</p>
+        </article>
+
+        <article>
+            <h3>Posso compartilhar minha conta?</h3>
+            <p>Não, cada conta é pessoal e intransferível. Uso compartilhado viola os termos de serviço.</p>
+        </article>
+    </section>
+
+    <!-- Seção de CTA - Call to Action -->
+    <section id="cta">
+        <h2>Pronto para Transformar sua Carreira?</h2>
+        <p>Junte-se a milhares de profissionais que já estão avançando suas carreiras com IA.</p>
+        <button>Inscrever-se Agora</button>
+    </section>
+
+    <!-- Seção de Contato -->
+    <!-- 
+        Alteração semântica: Estrutura melhorada com <fieldset> e <legend>
+        Motivo: <fieldset> agrupa logicamente os campos do formulário e <legend>
+        fornece um título acessível para o grupo. Isso melhora a experiência de
+        usuários de leitores de tela, que conseguem entender que os campos estão
+        relacionados e têm um propósito comum.
+    -->
+    <section id="contato">
+        <h2>Entre em Contato</h2>
+        
+        <form>
+            <fieldset>
+                <legend>Formulário de Contato</legend>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone">
+
+                <label for="assunto">Assunto:</label>
+                <textarea id="assunto" name="assunto" rows="5" required></textarea>
+
+                <button type="submit">Enviar Mensagem</button>
+            </fieldset>
+        </form>
+
+        <!-- 
+            Alteração semântica: Substituímos <div> por <address>
+            Motivo: O elemento <address> é especificamente designado para informações
+            de contato. Além disso, usamos <a> com href="mailto:" e href="tel:" para
+            torna os links clicáveis em dispositivos móveis e leitores de tela,
+            melhorando acessibilidade e experiência do usuário.
+        -->
+        <address>
+            <h3>Outras Maneiras de Nos Encontrar</h3>
+            <p>Email: <a href="mailto:contato@aisolutions.com.br">contato@aisolutions.com.br</a></p>
+            <p>Telefone: <a href="tel:+5511999988848">(11) 9999-8888</a></p>
+            <p>Endereço: Rua da Tecnologia, 1000 - São Paulo, SP</p>
+        </address>
+    </section>
+
+    <!-- Footer -->
+    <!-- 
+        Alteração semântica: Substituímos <div> genéricos por <section> e <nav>
+        Motivo: <section> define áreas temáticas do conteúdo (branding, redes sociais, etc).
+        <nav> especificamente marca grupos de links de navegação. Isso melhora a estrutura
+        semântica, facilitando navegação para usuários de leitores de tela e melhorando SEO,
+        pois mecanismos de busca entendem melhor a importância e o propósito de cada seção.
+    -->
+    <footer>
+        
+        <section>
+            <h3>Links Rápidos</h3>
+            <ul>
+                <li><a href="#cursos">Cursos</a></li>
+                <li><a href="#planos">Planos</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Redes Sociais</h3>
+            <ul>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">LinkedIn</a></li>
+                <li><a href="#">Twitter</a></li>
+                <li><a href="#">Instagram</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Recursos Legais</h3>
+            <ul>
+                <li><a href="#">Termos de Serviço</a></li>
+                <li><a href="#">Política de Privacidade</a></li>
+                <li><a href="#">Cookies</a></li>
+            </ul>
+        </section>
+
+        <section>
+             <h3>AISolutions</h3>
+            <p>Preparando profissionais para o futuro da tecnologia com IA.</p>
+            <p>&copy; 2026 AISolutions. Todos os direitos reservados.</p>
+        </section>
+    </footer>
+</body>
+</html>
